@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060d18" />
+      <stop offset="100%" stop-color="#0e1b30" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+  <g opacity="0.08" stroke="#00f0ff" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90" />
+    <line x1="0" y1="180" x2="800" y2="180" />
+    <line x1="0" y1="270" x2="800" y2="270" />
+    <line x1="0" y1="360" x2="800" y2="360" />
+    <line x1="160" y1="0" x2="160" y2="450" />
+    <line x1="320" y1="0" x2="320" y2="450" />
+    <line x1="480" y1="0" x2="480" y2="450" />
+    <line x1="640" y1="0" x2="640" y2="450" />
+  </g>
+  <circle cx="400" cy="225" r="185" fill="#06b6d4" opacity="0.12" filter="url(#glow)" />
+  <rect x="50" y="35" width="700" height="380" rx="16" fill="#0a1322" stroke="#1e3a5f" stroke-width="2" />
+  <rect x="50" y="35" width="700" height="42" rx="16" fill="#101f36" />
+  <rect x="50" y="65" width="700" height="12" fill="#101f36" />
+  <circle cx="78" cy="56" r="6" fill="#ef4444" />
+  <circle cx="98" cy="56" r="6" fill="#f59e0b" />
+  <circle cx="118" cy="56" r="6" fill="#10b981" />
+  <rect x="150" y="46" width="360" height="20" rx="6" fill="#07101c" />
+  <text x="165" y="60" fill="#94a3b8" font-family="monospace" font-size="11">bunk-o-meter.vercel.app</text>
+  <rect x="615" y="46" width="115" height="20" rx="10" fill="#06b6d4" fill-opacity="0.2" stroke="#06b6d4" stroke-width="1" />
+  <text x="672" y="60" text-anchor="middle" fill="#67e8f9" font-family="system-ui, sans-serif" font-weight="700" font-size="10">OFFLINE PWA</text>
+  <g transform="translate(90, 105)">
+    <text x="0" y="40" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="800" font-size="34">Bunk-O-Meter</text>
+    <text x="0" y="70" fill="#67e8f9" font-family="system-ui, sans-serif" font-weight="600" font-size="16">Smart Attendance Margin Tracker • Safe Bunk Advisor • CGPA Sim</text>
+    <g transform="translate(0, 95)">
+      <rect width="125" height="32" rx="8" fill="#10253f" stroke="#06b6d4" stroke-width="1" />
+      <text x="62" y="21" text-anchor="middle" fill="#a5f3fc" font-family="system-ui" font-size="13" font-weight="600">React 19</text>
+      <rect x="137" width="135" height="32" rx="8" fill="#10253f" stroke="#3b82f6" stroke-width="1" />
+      <text x="204" y="21" text-anchor="middle" fill="#bfdbfe" font-family="system-ui" font-size="13" font-weight="600">Capacitor 8</text>
+      <rect x="284" width="125" height="32" rx="8" fill="#10253f" stroke="#10b981" stroke-width="1" />
+      <text x="346" y="21" text-anchor="middle" fill="#a7f3d0" font-family="system-ui" font-size="13" font-weight="600">IndexedDB</text>
+    </g>
+    <g transform="translate(0, 145)">
+      <rect width="620" height="135" rx="14" fill="#0d192b" stroke="#1e3a5f" stroke-width="1.5" />
+      <g transform="translate(20, 22)">
+        <rect width="180" height="90" rx="10" fill="#0c2a24" stroke="#10b981" stroke-width="1" />
+        <text x="16" y="30" fill="#6ee7b7" font-family="system-ui" font-size="11">Overall Status</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="26">82.4%</text>
+        <text x="16" y="78" fill="#6ee7b7" font-family="system-ui" font-size="11">Safe Zone (&gt;75%)</text>
+      </g>
+      <g transform="translate(220, 22)">
+        <rect width="180" height="90" rx="10" fill="#0e2238" stroke="#06b6d4" stroke-width="1" />
+        <text x="16" y="30" fill="#67e8f9" font-family="system-ui" font-size="11">Safe Bunks Left</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="26">+5</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Classes available</text>
+      </g>
+      <g transform="translate(420, 22)">
+        <rect width="180" height="90" rx="10" fill="#2a1d12" stroke="#f59e0b" stroke-width="1" />
+        <text x="16" y="30" fill="#fcd34d" font-family="system-ui" font-size="11">Storage Mode</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="22">100% Local</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Zero Server Uploads</text>
+      </g>
+    </g>
+  </g>
+</svg>

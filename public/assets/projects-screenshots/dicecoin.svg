@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070e1a" />
+      <stop offset="100%" stop-color="#111d36" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+  <g opacity="0.08" stroke="#38bdf8" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90" />
+    <line x1="0" y1="180" x2="800" y2="180" />
+    <line x1="0" y1="270" x2="800" y2="270" />
+    <line x1="0" y1="360" x2="800" y2="360" />
+    <line x1="160" y1="0" x2="160" y2="450" />
+    <line x1="320" y1="0" x2="320" y2="450" />
+    <line x1="480" y1="0" x2="480" y2="450" />
+    <line x1="640" y1="0" x2="640" y2="450" />
+  </g>
+  <circle cx="400" cy="225" r="185" fill="#38bdf8" opacity="0.11" filter="url(#glow)" />
+  <rect x="50" y="35" width="700" height="380" rx="16" fill="#0b1526" stroke="#1e3b5c" stroke-width="2" />
+  <rect x="50" y="35" width="700" height="42" rx="16" fill="#12213b" />
+  <rect x="50" y="65" width="700" height="12" fill="#12213b" />
+  <circle cx="78" cy="56" r="6" fill="#ef4444" />
+  <circle cx="98" cy="56" r="6" fill="#f59e0b" />
+  <circle cx="118" cy="56" r="6" fill="#10b981" />
+  <rect x="150" y="46" width="360" height="20" rx="6" fill="#08101d" />
+  <text x="165" y="60" fill="#94a3b8" font-family="monospace" font-size="11">dice-coin-olive.vercel.app</text>
+  <rect x="615" y="46" width="115" height="20" rx="10" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1" />
+  <text x="672" y="60" text-anchor="middle" fill="#bae6fd" font-family="system-ui, sans-serif" font-weight="700" font-size="10">MOBILE TOOL</text>
+  <g transform="translate(90, 105)">
+    <text x="0" y="40" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="800" font-size="34">Dice &amp; Coin Toolkit</text>
+    <text x="0" y="70" fill="#7dd3fc" font-family="system-ui, sans-serif" font-weight="600" font-size="16">3D Pip Dice Roller • Physics Coin Flipper • Cryptographic RNG</text>
+    <g transform="translate(0, 95)">
+      <rect width="140" height="32" rx="8" fill="#12243f" stroke="#38bdf8" stroke-width="1" />
+      <text x="70" y="21" text-anchor="middle" fill="#bae6fd" font-family="system-ui" font-size="13" font-weight="600">TypeScript</text>
+      <rect x="152" width="145" height="32" rx="8" fill="#12243f" stroke="#8b5cf6" stroke-width="1" />
+      <text x="224" y="21" text-anchor="middle" fill="#ddd6fe" font-family="system-ui" font-size="13" font-weight="600">Framer Motion</text>
+      <rect x="309" width="135" height="32" rx="8" fill="#12243f" stroke="#10b981" stroke-width="1" />
+      <text x="376" y="21" text-anchor="middle" fill="#a7f3d0" font-family="system-ui" font-size="13" font-weight="600">Haptics API</text>
+    </g>
+    <g transform="translate(0, 145)">
+      <rect width="620" height="135" rx="14" fill="#0f1b30" stroke="#1e3b5c" stroke-width="1.5" />
+      <g transform="translate(20, 22)">
+        <rect width="180" height="90" rx="10" fill="#112642" stroke="#38bdf8" stroke-width="1" />
+        <text x="16" y="30" fill="#7dd3fc" font-family="system-ui" font-size="11">Multi-Die Roller</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">1 – 6 Dice</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">3D Pip Physics</text>
+      </g>
+      <g transform="translate(220, 22)">
+        <rect width="180" height="90" rx="10" fill="#231c38" stroke="#8b5cf6" stroke-width="1" />
+        <text x="16" y="30" fill="#c4b5fd" font-family="system-ui" font-size="11">Fairness</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">Crypto RNG</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Unbiased Entropy</text>
+      </g>
+      <g transform="translate(420, 22)">
+        <rect width="180" height="90" rx="10" fill="#0f2822" stroke="#10b981" stroke-width="1" />
+        <text x="16" y="30" fill="#6ee7b7" font-family="system-ui" font-size="11">Permissions</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">Offline</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Zero Network Access</text>
+      </g>
+    </g>
+  </g>
+</svg>

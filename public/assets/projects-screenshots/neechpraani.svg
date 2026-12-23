@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b0e" />
+      <stop offset="100%" stop-color="#0c1824" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+  <g opacity="0.08" stroke="#10f5a1" stroke-width="1">
+    <line x1="0" y1="90" x2="800" y2="90" />
+    <line x1="0" y1="180" x2="800" y2="180" />
+    <line x1="0" y1="270" x2="800" y2="270" />
+    <line x1="0" y1="360" x2="800" y2="360" />
+    <line x1="160" y1="0" x2="160" y2="450" />
+    <line x1="320" y1="0" x2="320" y2="450" />
+    <line x1="480" y1="0" x2="480" y2="450" />
+    <line x1="640" y1="0" x2="640" y2="450" />
+  </g>
+  <circle cx="400" cy="225" r="185" fill="#10f5a1" opacity="0.11" filter="url(#glow)" />
+  <rect x="50" y="35" width="700" height="380" rx="16" fill="#09121a" stroke="#164e3e" stroke-width="2" />
+  <rect x="50" y="35" width="700" height="42" rx="16" fill="#0e1b26" />
+  <rect x="50" y="65" width="700" height="12" fill="#0e1b26" />
+  <circle cx="78" cy="56" r="6" fill="#ef4444" />
+  <circle cx="98" cy="56" r="6" fill="#f59e0b" />
+  <circle cx="118" cy="56" r="6" fill="#10f5a1" />
+  <rect x="150" y="46" width="360" height="20" rx="6" fill="#070f16" />
+  <text x="165" y="60" fill="#94a3b8" font-family="monospace" font-size="11">neechpraani420.vercel.app</text>
+  <rect x="610" y="46" width="120" height="20" rx="10" fill="#10f5a1" fill-opacity="0.18" stroke="#10f5a1" stroke-width="1" />
+  <text x="670" y="60" text-anchor="middle" fill="#10f5a1" font-family="system-ui, sans-serif" font-weight="700" font-size="10">DIGITAL WORLD</text>
+  <g transform="translate(90, 105)">
+    <text x="0" y="40" fill="#ffffff" font-family="system-ui, sans-serif" font-weight="800" font-size="34">Neech_Praani420</text>
+    <text x="0" y="70" fill="#34d399" font-family="system-ui, sans-serif" font-weight="600" font-size="16">11-Zone Interactive Universe • Experiment Lab • Web Audio Synth</text>
+    <g transform="translate(0, 95)">
+      <rect width="140" height="32" rx="8" fill="#0d2228" stroke="#10f5a1" stroke-width="1" />
+      <text x="70" y="21" text-anchor="middle" fill="#a7f3d0" font-family="system-ui" font-size="13" font-weight="600">Next.js 14</text>
+      <rect x="152" width="140" height="32" rx="8" fill="#0d2228" stroke="#38bdf8" stroke-width="1" />
+      <text x="222" y="21" text-anchor="middle" fill="#bae6fd" font-family="system-ui" font-size="13" font-weight="600">Framer Motion</text>
+      <rect x="304" width="140" height="32" rx="8" fill="#0d2228" stroke="#f43f5e" stroke-width="1" />
+      <text x="374" y="21" text-anchor="middle" fill="#fecdd3" font-family="system-ui" font-size="13" font-weight="600">Web Audio API</text>
+    </g>
+    <g transform="translate(0, 145)">
+      <rect width="620" height="135" rx="14" fill="#0b1721" stroke="#1b433a" stroke-width="1.5" />
+      <g transform="translate(20, 22)">
+        <rect width="180" height="90" rx="10" fill="#0d2420" stroke="#10f5a1" stroke-width="1" />
+        <text x="16" y="30" fill="#6ee7b7" font-family="system-ui" font-size="11">Interactive Zones</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">11 Zones</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Cyberpunk UI</text>
+      </g>
+      <g transform="translate(220, 22)">
+        <rect width="180" height="90" rx="10" fill="#102032" stroke="#38bdf8" stroke-width="1" />
+        <text x="16" y="30" fill="#7dd3fc" font-family="system-ui" font-size="11">Deep-Dive Pages</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">14 Apps</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Dynamic Routes</text>
+      </g>
+      <g transform="translate(420, 22)">
+        <rect width="180" height="90" rx="10" fill="#231325" stroke="#e879f9" stroke-width="1" />
+        <text x="16" y="30" fill="#f0abfc" font-family="system-ui" font-size="11">Experiment Lab</text>
+        <text x="16" y="60" fill="#ffffff" font-family="system-ui" font-weight="800" font-size="24">8-Bit Synth</text>
+        <text x="16" y="78" fill="#94a3b8" font-family="system-ui" font-size="11">Dice • Coin • FX</text>
+      </g>
+    </g>
+  </g>
+</svg>
